@@ -1,0 +1,12 @@
+
+name: conceito_fitness_gourmet_app
+description: Super App da Conceito Fitness Gourmet
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  provider: ^6.0.0
